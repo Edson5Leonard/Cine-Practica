@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\trabajo-clase\\CineStar-\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\dao\\daocines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\dao\\daocines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\dao\\daopeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\dao\\daopeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|d:\\trabajo-clase\\cinestar-\\cinestar-\\views\\cine\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A8F623A-1E8D-41D9-A6CF-26E9D3081EBA}|CineStar-\\CineStar-.csproj|solutionrelative:cinestar-\\views\\cine\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\appsettings.json",
+              "RelativeDocumentMoniker": "CineStar-\\appsettings.json",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\appsettings.json",
+              "RelativeToolTip": "CineStar-\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T15:20:55.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "daoCines.cs",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Dao\\daoCines.cs",
+              "RelativeDocumentMoniker": "CineStar-\\Dao\\daoCines.cs",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Dao\\daoCines.cs",
+              "RelativeToolTip": "CineStar-\\Dao\\daoCines.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T15:10:26.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "daoPeliculas.cs",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Dao\\daoPeliculas.cs",
+              "RelativeDocumentMoniker": "CineStar-\\Dao\\daoPeliculas.cs",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Dao\\daoPeliculas.cs",
+              "RelativeToolTip": "CineStar-\\Dao\\daoPeliculas.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T15:05:08.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PeliculaController.cs",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Controllers\\PeliculaController.cs",
+              "RelativeDocumentMoniker": "CineStar-\\Controllers\\PeliculaController.cs",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Controllers\\PeliculaController.cs",
+              "RelativeToolTip": "CineStar-\\Controllers\\PeliculaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:38:27.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CineController.cs",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Controllers\\CineController.cs",
+              "RelativeDocumentMoniker": "CineStar-\\Controllers\\CineController.cs",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Controllers\\CineController.cs",
+              "RelativeToolTip": "CineStar-\\Controllers\\CineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:37:12.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "View.cshtml",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Views\\Cine\\View.cshtml",
+              "RelativeDocumentMoniker": "CineStar-\\Views\\Cine\\View.cshtml",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Views\\Cine\\View.cshtml",
+              "RelativeToolTip": "CineStar-\\Views\\Cine\\View.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T14:36:37.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CineStar-\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CineStar-\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:35:10.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Program.cs",
+              "RelativeDocumentMoniker": "CineStar-\\Program.cs",
+              "ToolTip": "D:\\trabajo-clase\\CineStar-\\CineStar-\\Program.cs",
+              "RelativeToolTip": "CineStar-\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:31:47.347Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
